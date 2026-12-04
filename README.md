@@ -4,14 +4,14 @@ This site is built for DevOps Assignment 7.
 
 ## Recent activity
 <!--START_SECTION:activity-->
-1. 🎉 Created a new branch feat/v2-foundation in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/tree/feat/v2-foundation)
-2. 🗑️ Deleted a branch perf/v2-hero-early in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert)
-3. 📝 Committed to main in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/commit/13e2d7b2db7c11a76c5a10fec52c600c23f7156f)
-4. 📝 Committed to feat/v2-settings in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/commit/4304756d3261858388a312f71b222449156fe083)
-5. 🎉 Created a new branch fix/v2-list-order in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/tree/fix/v2-list-order)
-6. 🎉 Created a new branch fix/daily-business-days in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/tree/fix/daily-business-days)
-7. 📝 Committed to main in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/commit/3868ebb38adfa0611e019eca460120a835d65eb6)
-8. 🎉 Created a new branch docs/new-layout-rollout in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/tree/docs/new-layout-rollout)
-9. 🔀 Merged PR #100 in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/pull/100)
-10. 📥 Opened PR #100 in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/pull/100)
+1. 📝 Committed to main in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/commit/89f1238bbec812f9b2759823594a8d7e67b819f3)
+2. 🗑️ Deleted a branch feat/v2-trips in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert)
+3. 📝 Committed to main in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/commit/e36f03ae5312914789de5b9b10d9161cf13b4b70)
+4. 🎉 Created a new branch feat/v2-guest in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/tree/feat/v2-guest)
+5. 📝 Committed to main in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/commit/025eb7596451da6284654e6e207a9f9a4a79fcab)
+6. 🗑️ Deleted a branch feat/v2-settings in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert)
+7. 🗑️ Deleted a branch feat/v2-mobile in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert)
+8. 📝 Committed to main in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/commit/eda124c590f554f3fdbc658f067d47cc094c75ff)
+9. 🎉 Created a new branch feat/v2-rules in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/tree/feat/v2-rules)
+10. 🗑️ Deleted a branch feat/v2-foundation in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert)
 <!--END_SECTION:activity-->
