@@ -4,14 +4,14 @@ This site is built for DevOps Assignment 7.
 
 ## Recent activity
 <!--START_SECTION:activity-->
-1. 🎉 Created a new branch fix/v2-quieter-notes in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/tree/fix/v2-quieter-notes)
-2. 📝 Committed to main in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/commit/15036d256121a0eb001d3346cef919da89668908)
-3. 🗑️ Deleted a branch feat/v1-public-layout in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert)
-4. 🗑️ Deleted a branch fix/v2-daily-gaps-bizdays in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert)
-5. 📝 Committed to main in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/commit/8ac02a396ab66c7af5c940015064196ccf362c48)
-6. 🗑️ Deleted a branch docs/new-layout-open-plan in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert)
-7. 🗑️ Deleted a branch fix/v2-quieter-notes in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert)
-8. 📝 Committed to docs/new-layout-open-plan in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/commit/fdb862fcad4d0603c496c67e62f3e4df64fb5bf8)
-9. 📝 Committed to main in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/commit/f5697bbadf5c705229e6d0a8a0203dccfe0c04cf)
-10. 🎉 Created a new branch feat/v2-mobile in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/tree/feat/v2-mobile)
+1. 🗑️ Deleted a branch feat/logo-bell in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert)
+2. 🎉 Created a new branch fix/v2-kpi-grid in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/tree/fix/v2-kpi-grid)
+3. 📝 Committed to main in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/commit/bd13d93542d6a0720371f676ac35d831c03462d0)
+4. 🗑️ Deleted a branch fix/layout-no-flash in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert)
+5. 📝 Committed to main in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/commit/b4614eec5e748f681d2d1a02b131ff426bff8f9c)
+6. 🎉 Created a new branch fix/v2-daily-gaps-bizdays in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/tree/fix/v2-daily-gaps-bizdays)
+7. 📝 Committed to main in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/commit/3a5a4a9cef08aa039359c5875b474ed4719b7878)
+8. 🗑️ Deleted a branch feat/layout-v1-param in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert)
+9. 📝 Committed to perf/v1-idle-when-v2 in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/commit/e375cf93ba497e144be172e54e43dd261691ae74)
+10. 📝 Committed to main in [XYSMR/fx-alert](https://github.com/XYSMR/fx-alert/commit/917a14413bb79b5b45a0f768cdc7cd4205b2067d)
 <!--END_SECTION:activity-->
